@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="data.js" defer></script>
+    <script src="script.js" defer></script>
+
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">NETFLIX</a>
+    <div class="search-box">
+        <img src="images/search.svg" alt="search">
+        <input type="text" id="searchInput" placeholder="Search by Title or Genre">
+      
+    </div>
+    </nav>
+
+
+  <header class="hero" id="hero"></header>
+
+  <main class="rows"></main>
+
+
+  <section id="searchResults" class="search-results" hidden>
+    <h2 id="resulyTitle"></h2>
+    <div class="grid" id="resultGrid"></div>
+  </section>
+</body>
+</html>
